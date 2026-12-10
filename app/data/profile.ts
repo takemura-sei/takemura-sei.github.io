@@ -6,20 +6,18 @@ export const profile = {
   role: 'Frontend Engineer',
   // プロフィール写真。public/images/profile.png を自分の写真で上書きする(正方形がおすすめ)
   // 写真を出さない場合は空文字にする
-  avatar: '/images/profile.png',
+  avatar: '/images/profile.jpeg',
   // 写真の下に小さく出す情報。不要な行は消せば表示されない
-  // TODO: 出身地・生年月日を自分のものに書き換える
   facts: [
-    { label: '出身', value: '〇〇県' },
-    { label: '生年月日', value: '20XX.XX.XX' },
+    { label: '出身', value: '大阪府' },
+    { label: '生年月日', value: '1997.11' },
     { label: '趣味', value: 'フットサル / デジタルイラスト' },
   ],
-  // TODO: 自己紹介文は自分の言葉で調整する
   intro:
     'Vue / Nuxt を中心に、クレジットカード会社の会員向けサービスのフロントエンド開発に約3年携わっています。'
     + '現在はバックエンドまで含めたフルスタックな開発に取り組み、将来は技術を活かしながらチームをまとめるプレイングマネージャーを目指しています。',
   links: {
-    github: 'https://github.com/TODO',
+    github: 'https://github.com/takemura-sei',
     // 必要なものだけ残す
     zenn: '',
     x: '',
@@ -28,17 +26,14 @@ export const profile = {
 
 /**
  * Contact セクション。
- * TODO: メールアドレスと各サービスの URL を自分のものに書き換える
  *   - メールを公開したくなければ email を空文字にする(ボタンが消える)
  *   - links は不要な行を消す / 必要なら足す
  */
 export const contact: { message: string; email: string; links: ContactLink[] } = {
   message: 'カジュアル面談のご相談など、お気軽にご連絡ください。',
-  email: 'your.name@example.com',
+  email: 'poketest0917@gmail.com',
   links: [
-    { label: 'GitHub', url: 'https://github.com/TODO' },
-    { label: 'Findy', url: 'https://findy-code.io/TODO' },
-    { label: 'Wantedly', url: 'https://www.wantedly.com/id/TODO' },
+    { label: 'GitHub', url: 'https://github.com/takemura-sei' },
   ],
 }
 
@@ -54,7 +49,6 @@ export const skillLevels: Record<SkillLevel, string> = {
   5: 'チームをリードできる',
 }
 
-// TODO: レベルは仮の値。自分の感覚に合わせて調整する
 export const skills: SkillGroup[] = [
   {
     category: 'Frontend',
@@ -88,7 +82,6 @@ export const skills: SkillGroup[] = [
 
 /**
  * 経歴。会社ごとに担当案件(projects)を新しい順に並べる。
- * TODO: 期間・内容を職務経歴書に合わせて書き換える(20XX.XX は仮)
  * 常駐先の社名は出さず「クレジットカード会社」のようにぼかしておくのが無難
  */
 export const careers: Career[] = [
@@ -108,7 +101,7 @@ export const careers: Career[] = [
         stack: ['Vue 3', 'TypeScript', 'スクラム'],
       },
       {
-        period: '20XX.XX - 20XX.XX',
+        period: '2025.06 - 現在',
         title: 'Builder.io の導入',
         role: '導入リード',
         description:
@@ -116,22 +109,22 @@ export const careers: Career[] = [
         stack: ['Builder.io', 'Vue'],
       },
       {
-        period: '20XX.XX - 20XX.XX',
-        title: 'アプリ内 WebView 同意画面のリニューアル',
+        period: '2024.10 - 2025.01',
+        title: '分割払いシミュレーションページ改修',
         role: 'フロントエンド',
-        description: '(TODO: 概要)予定より前倒しでリリース。',
-        stack: ['Vue'],
+        description: 'リリース。',
+        stack: ['JavaScript'],
       },
       {
-        period: '20XX.XX - 20XX.XX',
+        period: '',
         title: 'その他の案件',
-        description: '分割払いシミュレーション、LINE LIFF アプリ、Dynamic Yield を使ったパーソナライズ施策 など',
+        description: 'LINE LIFF アプリ、Dynamic Yield を使ったパーソナライズ施策 など',
       },
     ],
   },
   {
     period: '2023.03',
     title: '東洋大学 卒業',
-    description: '',
+    description: '情報連携学部 情報連携学科にて、Web デザインや基礎的なプログラミングについて学ぶ。',
   },
 ]

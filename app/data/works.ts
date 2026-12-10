@@ -1,6 +1,5 @@
 import type { Work } from './types'
 
-// TODO: demoUrl / repoUrl を実際の URL に差し替える
 export const works: Work[] = [
   {
     slug: 'pokedex',
@@ -30,13 +29,9 @@ export const works: Work[] = [
         problem: 'データや画像が後から読み込まれるたびにレイアウトが大きくずれていた(CLS 0.636)',
         solution: '読み込み中はスケルトンを表示して、表示領域を先に確保するようにした。CLS は 0 に改善',
       },
-      {
-        problem: 'ログインしたユーザーだけが使える機能の作り方を学びたかった',
-        solution: 'Supabase の認証を組み込み、お気に入り登録をログインユーザー限定の機能として実装した',
-      },
     ],
-    demoUrl: '',
-    repoUrl: '',
+    demoUrl: 'https://pokemon-apply-v2-e3rv.vercel.app/pokedex',
+    repoUrl: 'https://github.com/takemura-sei/pokemon_apply_v2',
   },
   {
     slug: 'typing-battle',
@@ -80,8 +75,8 @@ export const works: Work[] = [
           'Claude Code 用に CLAUDE.md を用意し、技術スタック・開発の段階・ブランチ運用などのルールを明文化してから開発を進めた',
       },
     ],
-    demoUrl: '',
-    repoUrl: '',
+    demoUrl: 'https://typing-game-two-swart.vercel.app/',
+    repoUrl: 'https://github.com/takemura-sei/pokemon_apply_v2',
   },
   {
     slug: 'sports-booking',
@@ -98,7 +93,6 @@ export const works: Work[] = [
     demoUrl: '',
     repoUrl: '',
     status: 'wip',
-    // TODO: 進み具合に合わせて書き換える
     roadmap: [
       '施設・コートの API',
       '予約ロジック(同じ時間帯の重複チェック)',
