@@ -76,7 +76,7 @@ export const works: Work[] = [
       },
     ],
     demoUrl: 'https://typing-game-two-swart.vercel.app/',
-    repoUrl: 'https://github.com/takemura-sei/pokemon_apply_v2',
+    repoUrl: 'https://github.com/takemura-sei/typing-game',
   },
   {
     slug: 'sports-booking',
