@@ -105,8 +105,10 @@ export const careers: Career[] = [
         title: 'Builder.io の導入',
         role: '導入リード',
         description:
-          'ノーコード CMS の Builder.io 導入を主導。コンポーネント設計と運用フローを整え、コーディング工数を約70%削減。',
-        stack: ['Builder.io', 'Vue'],
+          'Figma のデザインからコードを自動生成する AI ツール Builder.io の導入を主導。'
+          + 'デザイナーと分担して Figma の作り方とプロンプトを整備し、コーディング知識の少ない部署(月30本のキャンペーンページを制作)にも展開。'
+          + 'レビューを挟む運用で品質を保ちつつ、コーディング時間を約70%削減した。',
+        stack: ['Builder.io', 'Figma', 'Vue'],
       },
       {
         period: '2024.10 - 2025.01',
